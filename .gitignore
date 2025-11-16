@@ -29,3 +29,9 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Ignorer les secrets
+src/main/resources/application-secret.properties
+
+# Ignorer les secrets
+src/main/resources/application.properties
