@@ -1,0 +1,39 @@
+{
+  "badWords": {
+    "fr": [
+      "abruti", "agresser", "alcoolique", "animal", "atteinte", "barbare", "battre",
+      "blasphème", "blesser", "bombarder", "casser", "catastrophe", "charogne", "chiant",
+      "connard", "conne", "crétin", "cruauté", "cynique", "débile", "défoncer", "dégage",
+      "dégueulasse", "démon", "destruction", "diable", "dominer", "empoisonner", "ennemi",
+      "enterrer", "envahir", "étrangler", "exploser", "exterminer", "faux-cul", "fermer ta gueule",
+      "fou", "frapper", "garce", "guerre", "gueule", "haine", "harceler", "hurler", "hypocrite",
+      "idiot", "imbécile", "incendier", "insulter", "jaloux", "lâche", "massacrer", "maudit",
+      "menacer", "merde", "mépriser", "meurtre", "monstre", "mort", "nuisible", "ordure", "peste",
+      "pirate", "pourri", "pousser", "prostituée", "rage", "raclure", "raté", "répugnant",
+      "ridiculiser", "sacrilège", "sadique", "salaud", "saleté", "satan", "scandale", "sodomiser",
+      "souffrance", "stupide", "suicider", "taper", "terroriser", "torture", "traître", "tricheur",
+      "truand", "tuer", "vampire", "vautour", "viol", "violent", "violence", "voleur", "vomir",
+      "injure", "haineux", "racisme", "inceste", "arnaque", "tromperie", "persécuter",
+      "sanglant", "sorcellerie", "orgueil", "trahison", "anarchie", "cataclysme", "venin",
+      "fléau", "épouvantable", "effrayant", "dégoûtant", "sang", "cannibale", "barbare",
+      "cauchemar", "calomnie", "sadisme", "scélérat", "pervers", "assassiner"
+    ],
+    "en": [
+      "abuse", "aggress", "alcoholic", "animal", "annihilate", "attack", "assault", "asshole",
+      "bastard", "beat", "bitch", "blow up", "bloody", "bomb", "break", "bully", "burn", "bury",
+      "cheat", "crap", "creep", "criminal", "cruel", "cursed", "cut", "damn", "dead", "death",
+      "demon", "destroy", "devil", "disgusting", "dominate", "enemy", "explode", "fag", "freak",
+      "fuck", "get lost", "gross", "hate", "hateful", "hell", "hit", "homophobe", "horrible",
+      "idiot", "ignorant", "insult", "jerk", "kill", "liar", "loser", "lunatic", "madman",
+      "maggot", "massacre", "mess", "monster", "moron", "murder", "nazi", "nonsense", "pain",
+      "pathetic", "pervert", "piss off", "poison", "punch", "racist", "rage", "rapist", "retard",
+      "ridiculous", "rotten", "rude", "sadist", "scum", "selfish", "shit", "shoot", "slap", "slut",
+      "smash", "stupid", "suffer", "suicide", "terror", "threat", "toxic", "trash", "troll",
+      "torture", "ugly", "vicious", "violence", "violent", "vomit", "whore", "witch", "worthless",
+      "wreck", "molester", "pedophile", "thief", "savage", "barbaric", "maniac", "atrocity",
+      "bloodshed", "catastrophe", "depraved", "disaster", "mass murderer", "slaughter", "corrupt",
+      "vile", "revolting", "foul", "vandal", "heinous", "hideous", "offensive", "obscene",
+      "viciousness", "abhorrent", "ferocious", "sinister", "oppressor", "villain", "desecrate"
+    ]
+  }
+}
